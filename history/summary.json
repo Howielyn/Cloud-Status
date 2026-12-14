@@ -192,20 +192,20 @@
     "url": "https://filebin.net",
     "icon": "https://icons.duckduckgo.com/ip3/filebin.net.ico",
     "slug": "filebin",
-    "status": "down",
-    "uptime": "99.81%",
-    "uptimeDay": "94.55%",
-    "uptimeWeek": "99.22%",
-    "uptimeMonth": "98.66%",
-    "uptimeYear": "99.81%",
-    "time": 692,
-    "timeDay": 0,
-    "timeWeek": 605,
-    "timeMonth": 581,
-    "timeYear": 692,
+    "status": "up",
+    "uptime": "99.72%",
+    "uptimeDay": "76.22%",
+    "uptimeWeek": "96.60%",
+    "uptimeMonth": "98.05%",
+    "uptimeYear": "99.72%",
+    "time": 691,
+    "timeDay": 512,
+    "timeWeek": 592,
+    "timeMonth": 579,
+    "timeYear": 691,
     "dailyMinutesDown": {
       "2026-11-25": 510,
-      "2026-12-14": 79
+      "2026-12-14": 342
     }
   },
   {
