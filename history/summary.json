@@ -193,11 +193,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/filebin.net.ico",
     "slug": "filebin",
     "status": "down",
-    "uptime": "99.83%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.84%",
-    "uptimeYear": "99.83%",
+    "uptime": "99.81%",
+    "uptimeDay": "94.55%",
+    "uptimeWeek": "99.22%",
+    "uptimeMonth": "98.66%",
+    "uptimeYear": "99.81%",
     "time": 692,
     "timeDay": 0,
     "timeWeek": 605,
@@ -205,7 +205,7 @@
     "timeYear": 692,
     "dailyMinutesDown": {
       "2026-11-25": 510,
-      "2026-12-14": 0
+      "2026-12-14": 79
     }
   },
   {
