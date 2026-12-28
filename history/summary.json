@@ -4,17 +4,17 @@
     "url": "https://catbox.moe",
     "icon": "https://icons.duckduckgo.com/ip3/catbox.moe.ico",
     "slug": "catbox",
-    "status": "down",
-    "uptime": "97.96%",
-    "uptimeDay": "93.45%",
-    "uptimeWeek": "94.61%",
-    "uptimeMonth": "98.76%",
-    "uptimeYear": "97.93%",
-    "time": 596,
-    "timeDay": 133,
-    "timeWeek": 3000,
-    "timeMonth": 1028,
-    "timeYear": 582,
+    "status": "up",
+    "uptime": "97.94%",
+    "uptimeDay": "86.48%",
+    "uptimeWeek": "93.61%",
+    "uptimeMonth": "98.53%",
+    "uptimeYear": "97.91%",
+    "time": 595,
+    "timeDay": 176,
+    "timeWeek": 2691,
+    "timeMonth": 1030,
+    "timeYear": 581,
     "dailyMinutesDown": {
       "2025-12-30": 79,
       "2026-01-02": 127,
@@ -88,7 +88,7 @@
       "2026-10-20": 78,
       "2026-10-22": 620,
       "2026-12-22": 449,
-      "2026-12-28": 94
+      "2026-12-28": 195
     }
   },
   {
@@ -105,7 +105,7 @@
     "time": 3545,
     "timeDay": 136,
     "timeWeek": 353,
-    "timeMonth": 364,
+    "timeMonth": 341,
     "timeYear": 2517,
     "dailyMinutesDown": {
       "2025-12-29": 162,
@@ -196,7 +196,7 @@
     "time": 687,
     "timeDay": 742,
     "timeWeek": 570,
-    "timeMonth": 594,
+    "timeMonth": 595,
     "timeYear": 687,
     "dailyMinutesDown": {
       "2026-11-25": 510,
@@ -235,7 +235,7 @@
     "time": 532,
     "timeDay": 487,
     "timeWeek": 456,
-    "timeMonth": 483,
+    "timeMonth": 482,
     "timeYear": 532,
     "dailyMinutesDown": {
       "2026-01-11": 23,
@@ -256,7 +256,7 @@
     "time": 1065,
     "timeDay": 869,
     "timeWeek": 672,
-    "timeMonth": 810,
+    "timeMonth": 798,
     "timeYear": 1065,
     "dailyMinutesDown": {
       "2026-08-23": 62,
@@ -281,7 +281,7 @@
     "time": 557,
     "timeDay": 588,
     "timeWeek": 516,
-    "timeMonth": 568,
+    "timeMonth": 555,
     "timeYear": 557,
     "dailyMinutesDown": {}
   }
