@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/catbox.moe.ico",
     "slug": "catbox",
     "status": "down",
-    "uptime": "97.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.55%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "97.94%",
+    "uptime": "97.96%",
+    "uptimeDay": "93.45%",
+    "uptimeWeek": "94.61%",
+    "uptimeMonth": "98.76%",
+    "uptimeYear": "97.93%",
     "time": 596,
     "timeDay": 133,
     "timeWeek": 3000,
@@ -87,7 +87,8 @@
       "2026-10-21": 330,
       "2026-10-20": 78,
       "2026-10-22": 620,
-      "2026-12-22": 449
+      "2026-12-22": 449,
+      "2026-12-28": 94
     }
   },
   {
